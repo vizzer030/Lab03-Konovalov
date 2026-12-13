@@ -224,3 +224,9 @@ Console.WriteLine($"Есть карта клиента: {conditionByCard}");
 Console.WriteLine($"Выполнены оба условия покупки: {eligibleByPurchase}");
 
 Console.WriteLine($"Положена скидка: {eligibleForDiscount}");
+Console.WriteLine();
+Console.WriteLine("Проверка контрольного вопроса №5");
+
+int controlResult = 10 - 2 * 3 + 4 / 2;
+
+Console.WriteLine($"10 - 2 * 3 + 4 / 2 = {controlResult}");
