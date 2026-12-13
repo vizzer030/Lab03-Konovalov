@@ -145,3 +145,42 @@ int number = int.Parse(Console.ReadLine());
 bool isEven = number % 2 == 0;
 
 Console.WriteLine($"Число {number} чётное: {isEven}");
+Console.WriteLine();
+Console.WriteLine("Самостоятельное задание 2: инкремент");
+
+// Пример 1: присваивание
+
+int x1 = 5;
+int result1 = x1++;
+
+Console.WriteLine($"Пример 1: result = {result1}, x = {x1}");
+
+// x++ сначала передал старое значение 5,
+// а затем увеличил x1 до 6.
+
+int x2 = 5;
+int result2 = ++x2;
+
+Console.WriteLine($"Пример 2: result = {result2}, x = {x2}");
+
+// ++x сначала увеличил x2 до 6,
+// а затем передал новое значение.
+
+// Пример 3: арифметическое выражение
+
+int x3 = 5;
+int result3 = 10 + x3++;
+
+Console.WriteLine($"Пример 3: 10 + x++ = {result3}, x = {x3}");
+
+// Сначала к 10 прибавилось старое значение x3 (5).
+// Поэтому результат равен 15, а x3 стал равен 6.
+
+int x4 = 5;
+int result4 = 10 + ++x4;
+
+Console.WriteLine($"Пример 4: 10 + ++x = {result4}, x = {x4}");
+
+// Сначала x4 увеличился до 6.
+// Затем к 10 прибавилось 6.
+// Поэтому результат равен 16.
