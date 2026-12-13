@@ -184,3 +184,43 @@ Console.WriteLine($"Пример 4: 10 + ++x = {result4}, x = {x4}");
 // Сначала x4 увеличился до 6.
 // Затем к 10 прибавилось 6.
 // Поэтому результат равен 16.
+Console.WriteLine();
+Console.WriteLine("Калькулятор скидки");
+
+Console.Write("Введите сумму покупки: ");
+double purchaseAmount = double.Parse(Console.ReadLine());
+
+Console.Write("Есть карта постоянного клиента? (1 - да, 0 - нет): ");
+int cardInput = int.Parse(Console.ReadLine());
+
+bool hasLoyaltyCard = (cardInput == 1);
+
+Console.Write("Введите количество товаров: ");
+int productCount = int.Parse(Console.ReadLine());
+
+// Проверяем первое условие
+bool conditionByAmount = purchaseAmount >= 3000;
+
+// Проверяем второе условие
+bool conditionByProducts = productCount >= 3;
+
+// Проверяем наличие карты
+bool conditionByCard = hasLoyaltyCard;
+
+// Проверяем общие условия
+bool eligibleByPurchase = conditionByAmount && conditionByProducts;
+
+// Итоговое условие получения скидки
+bool eligibleForDiscount = eligibleByPurchase || conditionByCard;
+
+// Выводим результаты
+Console.WriteLine();
+Console.WriteLine("Результат проверки скидки");
+
+Console.WriteLine($"Покупка от 3000 рублей: {conditionByAmount}");
+Console.WriteLine($"Количество товаров от 3: {conditionByProducts}");
+Console.WriteLine($"Есть карта клиента: {conditionByCard}");
+
+Console.WriteLine($"Выполнены оба условия покупки: {eligibleByPurchase}");
+
+Console.WriteLine($"Положена скидка: {eligibleForDiscount}");
